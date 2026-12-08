@@ -1,0 +1,8 @@
+{
+  "appId": "com.ultracamera.pro",
+  "appName": "Ultra Portrait Camera Pro",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
